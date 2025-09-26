@@ -1,2 +1,2 @@
-# Information-C2
+# Information design-C2
 Indice html e CSS
